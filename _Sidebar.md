@@ -17,3 +17,6 @@
   * Coming soon...
 * Usage
   * Coming soon...
+* [Usefull links](https://github.com/Tonemon/TensorAI/wiki/Usefull-links)
+  * [Tensorflow related](https://github.com/Tonemon/TensorAI/wiki/Usefull-links#tensorflow-related)
+  * [Docker related](https://github.com/Tonemon/TensorAI/wiki/Usefull-links#docker-related)
