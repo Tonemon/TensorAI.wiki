@@ -21,11 +21,11 @@ The installation instructions for docker and the tensorflow docker container can
 ## Python Libraries
 A lot of libraries came preinstalled with the installation of the Tensorflow (Jupyter) container. The most important libraries (with versions) are listed below and every new library installed will be added below.
 
-- preinstalled: ```jupyter (1.0.0)```, ```Keras-Applications (1.0.8)``` and ```Keras-Preprocessing (1.1.0)```, ```tensorflow (2.0.0)```, ```virtualenv (16.7.8)```
+- some of the preinstalled libraries: ```jupyter (1.0.0)```, ```Keras-Applications (1.0.8)``` and ```Keras-Preprocessing (1.1.0)```, ```tensorflow (2.0.0)```, ```virtualenv (16.7.8)```
 - custom libraries: ```pandas (0.25.3)```
 
 ### Extra information about Custom Libraries
-- We are using the ```pandas (0.25.3)``` library to make the .csv datasets readable and usable for the neural network to read.
+- We are using the ```pandas (0.25.3)``` library to make the .csv datasets readable and usable for the neural network to read. More information about the pandas library can be found [here](https://pandas.pydata.org/).
 
 ## Datasets
 We are using two datasets for this project: ```total-traffic.csv``` and ```volatility.csv```. These two datasets contain entries (every minute) of the network load in MBit/s and the market volatility in percent. These datasets are/will not be available online, so you should generate your own datasets to continue with this project.
