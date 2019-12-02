@@ -1,1 +1,0 @@
-Studies of Tensorflow and Tensorflow Keras.
