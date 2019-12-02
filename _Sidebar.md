@@ -11,8 +11,9 @@
     * [Custom Libraries](https://github.com/Tonemon/TensorAI/wiki/Get-Started#extra-information-about-custom-libraries)
   * [Datasets](https://github.com/Tonemon/TensorAI/wiki/Get-Started#datasets)
 * [Code Documentation](https://github.com/Tonemon/TensorAI/wiki/Code-Documentation)
-* Installation
-  * Environment setup
+* [Installation](https://github.com/Tonemon/TensorAI/wiki/Installation)
+  * [Environment setup](https://github.com/Tonemon/TensorAI/wiki/Installation#environment-setup)
+    * [Container setup](https://github.com/Tonemon/TensorAI/wiki/Installation#container-setup)
   * Coming soon...
 * Usage
   * Coming soon...
