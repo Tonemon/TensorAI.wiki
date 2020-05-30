@@ -1,4 +1,4 @@
-# Table of Contents
+# Project Contents
 * [Home](https://github.com/Tonemon/TensorAI/wiki)
 * [About this project](https://github.com/Tonemon/TensorAI/wiki/About-this-project)
 * [Our Research](https://github.com/Tonemon/TensorAI/wiki/Research)
